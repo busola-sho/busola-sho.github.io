@@ -11,7 +11,7 @@
   --paper:#fdfdf9;--ink:#18221f;--copy:#28332e;--quiet:#535e56;
   --sun:#ffcb30;--wash:#ffea98;--line:#dbe0d8;
   --serif:"Source Sans 3",Arial,sans-serif;--display:Fraunces,Georgia,serif;
-  --sans:"DM Sans",Arial,sans-serif;--hand:Caveat,cursive;
+  --sans:"Source Sans 3",Arial,sans-serif;--hand:Caveat,cursive;
 }
 *{box-sizing:border-box}
 html{scroll-padding-top:2rem}
