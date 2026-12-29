@@ -1,181 +1,86 @@
----
-layout: default
----
-
-<!-- ABOUT -->
-<!-- ABOUT -->
-<section class="section" id="about">
-  <p class="section__label">about</p>
-  <div class="about-text">
-    <p class="about-intro">
-      Hi, I'm Busolami
-      <span style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 300; color: var(--ink-dark);">
-        (boo · so · lah · me)
-      </span>
-    </p>
-
-  <p>
-  I recently completed an MPhil in Machine Learning and Machine Intelligence at the
-  University of Cambridge, specialising in Speech and Language Processing. Before
-  Cambridge, I spent over a year working as a software engineer at an early-stage
-  technology startup.
-  </p>
-
-<p>
-  I’m drawn to work that spans technical investigation and the wider decisions it
-  informs. I enjoy building and evaluating AI systems, understanding where they
-  fail, and stepping back to consider what the findings mean for high-stakes
-  deployment (such as legal settings, healthcare etc.), governance, and policy. Ideally, I’d work across that full cycle,
-  bringing my technical background to help ensure that decisions reflect what
-  systems can and cannot do, and where the evidence remains uncertain.
-</p>
-
-<p>
-  My dissertation brought these interests together through work with Police Scotland
-  on trustworthy speech recognition. I explored how to evaluate errors that change
-  the meaning of a transcript, combine outputs from multiple models, and support
-  human review. I’m now a Research Fellow at the Global Center on AI Governance,
-  contributing to research on AI safety, evaluations and responsible deployment in
-  resource-constrained settings.
-</p>
-
-    <div class="about-links">
-      <a href="https://github.com/Olubusolami-R" target="_blank" rel="noopener">github</a>
-      <a href="https://linkedin.com/in/olubusolami-sogunle" target="_blank" rel="noopener">linkedin</a>
-    </div>
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olubusolami Sogunle</title>
+<meta name="description" content="Busolami Sogunle is a technologist with a passion for AI research, particularly AI measurement science, LLM judges and human–AI complementarity.">
+<meta name="theme-color" content="#fdfdf9">
+<link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+<link rel="preload" href="./assets/fonts/Lora_400Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="./assets/main.css">
+<script>
+  // Keep old bookmarks to sections of the single-page site working.
+  const destinations = {'#research':'research/', '#projects':'research/#projects', '#writing':'writing/', '#community':'community/'};
+  if (Object.hasOwn(destinations,location.hash)) {
+    const target = destinations[location.hash];
+    location.replace(location.protocol === "file:" ? target.replace("/", "/index.html") : target);
+  }
+</script>
+</head>
+<body id="top" class="home">
+<a class="skip" href="#main">Skip to content</a>
+<div class="frame">
+<header class="top">
+  <a class="brand" href="./"><picture><source media="(max-width:48rem)" srcset="./assets/mark.svg"><img src="./assets/stem.svg" alt="" width="98" height="108"></picture><span>Olubusolami Sogunle</span></a>
+  <nav aria-label="Main"><a href="./" aria-current="page">Home</a><a href="./research/">Research</a><a href="./writing/">Writing</a><a href="./community/">Community</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="main">
+<section class="hero" id="about">
+  <div class="greeting">
+    <h1>Hi, I’m <i>Busolami.</i></h1>
+    <span class="pronunciation" aria-label="Pronounced boo so lah me"><svg aria-hidden="true" width="55" height="22" viewBox="0 0 55 22" fill="none"><path d="M53 7C44 5 35 8 34 13C33 21 44 18 42 13C39 3 19 16 3 6M9 3L2 5.5 6.6 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>boo · so · lah · me</span>
   </div>
+    <p>I’m a technologist with a passion for AI research. Lately, I’ve been drawn to <mark>AI measurement science</mark>.</p>
+    <p>I’ve always been interdisciplinary at heart, so I love how this emerging field connects maths and engineering with the social sciences and public policy.</p>
+    <p>I’m particularly interested in LLM judges and <span class="together">human–AI</span> complementarity. I want to understand when people and language models catch different mistakes and whether they make better judgements together.</p>
 </section>
+<section class="band">
+<h2>About me</h2>
+<div class="listing"><p>I’m a Research Fellow at the Global Center on AI Governance, where I study how teams with limited resources evaluate and use AI systems.</p>
+<p>I started out as a software engineer before doing an MPhil in Machine Learning and Machine Intelligence at the University of Cambridge. For my dissertation, I worked with Police Scotland to evaluate speech recognition systems.</p>
+<p>I found that a transcript could have a low word error rate and still change what a caller meant. That got me thinking about how much weight we give these scores when deciding whether to use an AI system. As I explored how to design more rigorous evaluations, I came across AI measurement science.</p>
+<a class="more" href="research/">Explore my research</a>
+</div>
+</section><section class="band">
+<h2>Selected writing</h2>
+<div class="listing">
+<article class="entry">
+<span class="meta">Substack</span>
+<div><h3><a href="https://substack.com/home/post/p-221808153">How my research interest took shape in 2026</a></h3></div>
+</article>
 
-<!-- RESEARCH -->
-<section class="section" id="projects">
-  <p class="section__label">projects</p>
-  <div class="row-list">
+<article class="entry">
+<span class="meta">Medium</span>
+<div><h3><a href="https://medium.com/@busolasogunle/ai-and-early-career-engineers-rethinking-what-it-means-to-grow-19d81c933d6f">AI and Early-Career Engineers: Rethinking What It Means to Grow</a></h3></div>
+</article>
 
-    <div class="row">
-      <p class="row__date">2026</p>
-      <p class="row__title">Trustworthy ASR for High-Stakes Transcription</p>
-      <p class="row__desc">
-          MPhil dissertation in collaboration with Police Scotland, investigating whether
-          standard speech-recognition metrics capture errors that matter in high-stakes
-          transcription. Developed a five-level meaning-alteration metric, validated seven
-          LLM judges against human labels, and evaluated a four-model ASR ensemble with
-          LLM-based fusion. Built sentence-level confidence estimates to support human
-          review, examining how evaluation evidence could inform the responsible use
-          of transcription systems in policing.
-      </p>
-      <div class="row__tags">
-        <span class="row__tag">speech</span>
-        <span class="row__tag">llms</span>
-        <span class="row__tag">evaluation</span>
-        <span class="row__tag">trustworthy ml</span>
-      </div>
-    </div>
-    <div class="row">
-      <p class="row__date">2026</p>
-      <p class="row__title">Email Copilot V2</p>
-      <p class="row__desc">
-        Built a Chrome extension and FastAPI backend for generating contextual email replies,
-        with configurable local and hosted LLM inference. Added Docker support and mocked LLM
-        tests for reproducible development.
-      </p>
-      <div class="row__tags">
-        <span class="row__tag">python</span>
-        <span class="row__tag">fastapi</span>
-        <span class="row__tag">docker</span>
-        <span class="row__tag">llms</span>
-      </div>
-      <a class="row__link" href="https://github.com/busola-sho/email-copilot-v2" target="_blank" rel="noopener">github →</a>
-    </div>
-
-    <div class="row">
-      <p class="row__date">2025</p>
-      <p class="row__title">Multilingual Climate Messaging Dataset</p>
-      <p class="row__desc">Co-created a climate NLP dataset across English, Hausa, Yoruba, and Igbo. Accepted for presentation at Deep Learning Indaba 2025, Kigali (African Datasets Showcase).</p>
-      <div class="row__tags">
-        <span class="row__tag">multilingual nlp</span>
-        <span class="row__tag">low-resource</span>
-        <span class="row__tag">african languages</span>
-      </div>
-      <a class="row__link" href="https://github.com/Olubusolami-R/multilingual-climate-messaging-dataset" target="_blank" rel="noopener">github →</a>
-    </div>
+<a class="more" href="writing/">All writing</a>
+</div>
+</section><section class="band">
+<h2>Community</h2>
+<div class="listing"><p>I help run research programmes at Machine Learning Lagos. We recently wrapped up Research Onramp, an eight-week programme for people getting started in machine learning research.</p>
+<a class="more" href="community/">More about my community work</a>
+</div>
 </section>
-
-<!-- COMMUNITY -->
-<section class="section" id="community">
-  <p class="section__label">community</p>
-  <div class="row-list">
-
-    <div class="row">
-      <p class="row__date">2025 – now</p>
-      <p class="row__title">Machine Learning Lagos · Research Team</p>
-      <p class="row__desc">Building ML research programs from the ground up, designing curricula, and creating pathways for people to develop genuine research skills and publish at global venues.</p>
-    </div>
-
-    <div class="row">
-      <p class="row__date">2024</p>
-      <p class="row__title">Technology for Social Change and Development · Community Manager</p>
-      <p class="row__desc">Supported digital empowerment initiatives across 22 African countries. Built and led a volunteer newsletter team that grew to 1,000+ reads per edition. Coordinated regional alumni communities across Africa and helped organise Egypt's first virtual chapter meetup. Developed an open source awareness strategy for both technical and non-technical audiences.</p>
-    </div>
-
-    <div class="row">
-      <p class="row__date">2022 – 2023</p>
-      <p class="row__title">GDG on Campus, Covenant University · Community and Programs Lead</p>
-      <p class="row__desc">Managed 2,000+ learners during the Sub-Saharan Africa GDSC Learning Challenge. Co-led the Innovate-Her Ideathon, the first all-female ideathon on campus, securing partnerships with Hebron Startup Lab and Heels and Tech, who supported participants with cash prizes. Organised workshops and events for 500+ members throughout the year.</p>
-    </div>
-
+</main>
+<footer id="contact">
+  <div class="contact">
+    <h2>Get in touch</h2>
+    <div><p>If you’re working on AI evaluation, have a paper you think I’d enjoy, or just want to say hi, you can reach me on <a href="https://www.linkedin.com/in/olubusolami-sogunle/">LinkedIn</a>.</p>
+    <div class="social"><a href="https://github.com/busola-sho"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .9A11.3 11.3 0 0 0 8.4 23c.57.1.78-.25.78-.55v-2.1c-3.15.68-3.82-1.34-3.82-1.34-.52-1.32-1.26-1.67-1.26-1.67-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.02 1.73 2.66 1.23 3.31.94.1-.73.39-1.23.72-1.51-2.52-.29-5.16-1.26-5.16-5.6 0-1.23.44-2.25 1.16-3.04-.12-.29-.5-1.44.11-3 0 0 .95-.31 3.12 1.16a10.96 10.96 0 0 1 5.67 0c2.16-1.47 3.11-1.16 3.11-1.16.62 1.56.23 2.71.12 3 .72.79 1.16 1.81 1.16 3.04 0 4.35-2.65 5.3-5.18 5.58.41.36.77 1.04.77 2.11v3.11c0 .3.21.66.78.55A11.3 11.3 0 0 0 12 .9Z"/></svg><span>GitHub</span></a><a href="https://www.linkedin.com/in/olubusolami-sogunle/"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2ZM4.35 9.3v10.4h3.2V9.3ZM6 4.2a1.87 1.87 0 1 0 0 3.74A1.87 1.87 0 0 0 6 4.2Zm4 5.1v10.4h3.2v-5.2q0-2.65 2-2.65 1.78 0 1.78 2.65v5.2h3.2v-6.16q0-4.54-3.82-4.54-2.25 0-3.25 1.8V9.3Z"/></svg><span>LinkedIn</span></a><a href="https://substack.com/@busolasho"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M3 1h18v2.3H3zm0 4.6h18v2.3H3zm0 4.6h18V23l-9-5-9 5z"/></svg><span>Substack</span></a><a href="https://medium.com/@busolasogunle"><svg aria-hidden="true" viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="6.5" cy="12" rx="6.5" ry="6.7"/><ellipse cx="17" cy="12" rx="3.3" ry="6.4"/><ellipse cx="22.7" cy="12" rx="1.2" ry="5.9"/></g></svg><span>Medium</span></a></div></div>
   </div>
-</section>
-
-<!-- WRITING -->
-<section class="section" id="writing">
-  <p class="section__label">writing</p>
-  <div class="row-list">
-
-    <div class="row">
-      <p class="row__date">Jul 2025</p>
-      <a class="row__title" href="https://medium.com/ai-in-plain-english/i-finally-understood-attention-is-all-you-need-after-so-long-heres-how-i-did-it-263b46273f9f" target="_blank" rel="noopener" style="text-decoration: none; color: inherit; display: block;">I Finally Understood "Attention is All You Need" After So Long. Here's how I Did It.</a>
-      <p class="row__desc">Breaking down the paper that pulled me into ML in the first place. Eight months into my MPhil, I now understand the paper in ways I couldn't have when I wrote this.</p>
-    </div>
-
-    <div class="row">
-      <p class="row__date">Jun 2025</p>
-      <a class="row__title" href="https://medium.com/ai-in-plain-english/word2vec-my-rookie-thoughts-on-the-landmark-nlp-paper-5536967a93e2" target="_blank" rel="noopener" style="text-decoration: none; color: inherit; display: block;">Word2Vec: My Rookie Thoughts on The Landmark NLP Paper</a>
-      <p class="row__desc">Reading foundational NLP papers slowly and carefully. Notes from someone still figuring it out.</p>
-    </div>
-
-    <div class="row">
-      <p class="row__date">Apr 2025</p>
-      <a class="row__title" href="https://medium.com/@busolasogunle" target="_blank" rel="noopener" style="text-decoration: none; color: inherit; display: block;">AI and Early-Career Engineers: Rethinking What It Means to Grow</a>
-      <p class="row__desc">On what it actually takes to grow as an engineer when AI can do most of the surface-level work.</p>
-    </div>
-    <p class="row__desc" style="margin-top: 1rem;">
-  Read more on <a href="https://medium.com/@busolasogunle" target="_blank" rel="noopener" style="color: var(--ink-mid);">Medium</a>.
-</p>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="section" id="contact">
-  <p class="section__label">contact</p>
-  <div>
-    <p class="contact-text">
-       Happy to connect about AI research and evaluation, research engineering, or work
-  linking technical evidence to governance and policy. Feel free to reach out about
-  opportunities, collaborations, or just to say hi!
-    </p>
-    <div class="contact-rows">
-      <div class="contact-row">
-        <span class="contact-row__label">github</span>
-        <a href="https://github.com/Olubusolami-R" target="_blank" rel="noopener">Olubusolami-R</a>
-      </div>
-      <div class="contact-row">
-        <span class="contact-row__label">linkedin</span>
-        <a href="https://linkedin.com/in/olubusolami-sogunle" target="_blank" rel="noopener">olubusolami-sogunle</a>
-      </div>
-      <div class="contact-row">
-        <span class="contact-row__label">medium</span>
-        <a href="https://medium.com/@busolasogunle" target="_blank" rel="noopener">medium.com/@busolasogunle</a>
-      </div>
-    </div>
-  </div>
-</section>
+  <div class="end"><span>© 2026 Olubusolami Sogunle</span><a href="#top">Back to top</a></div>
+</footer>
+</div>
+<script>
+  // Directory URLs work on GitHub Pages. Open their index files when browsing offline.
+  if (location.protocol === "file:") {
+    for (const a of document.querySelectorAll('a[href]')) {
+      const href = a.getAttribute('href');
+      if (href.startsWith('.') && href.endsWith('/')) a.setAttribute('href',href+'index.html');
+    }
+  }
+</script>
+</body>
+</html>

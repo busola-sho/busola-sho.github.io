@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research | Olubusolami Sogunle</title>
+<meta name="description" content="My research on AI measurement, language models as judges, human review and speech recognition with Police Scotland.">
+<meta name="theme-color" content="#fdfdf9">
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="preload" href="../assets/fonts/Lora_400Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="../assets/main.css">
+
+</head>
+<body id="top" class="research">
+<a class="skip" href="#main">Skip to content</a>
+<div class="frame">
+<header class="top">
+  <a class="brand" href="../"><picture><source media="(max-width:48rem)" srcset="../assets/mark.svg"><img src="../assets/stem.svg" alt="" width="98" height="108"></picture><span>Olubusolami Sogunle</span></a>
+  <nav aria-label="Main"><a href="../">Home</a><a href="../research/" aria-current="page">Research</a><a href="../writing/">Writing</a><a href="../community/">Community</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="main">
+<header class="intro"><h1>Research</h1><p>I’m interested in how AI evaluations inform decisions about where and when to use a system, and how much we can learn from evaluations carried out in a different setting.</p></header><section class="band">
+<h2>Current interests</h2>
+<div class="listing"><article class="story"><h3>How reliable are LLM judges?</h3>
+<p>When I used language models to assess transcripts for my dissertation, I had to decide how much to trust their ratings. I’m now interested in the errors a judge might consistently miss even when it agrees with human reviewers most of the time.</p></article>
+<article class="story"><h3>Where does human review help?</h3><p>If a reviewer can check only a few minutes of an hour-long recording, which parts should they listen to? I’m exploring how to tell when people and AI systems catch different errors, and whether working together helps them catch more of the ones that matter.</p></article></div>
+</section><section class="band" id="projects">
+<h2>Selected work</h2>
+<div class="listing">
+<article class="story" id="speech">
+<span class="meta">2026 · Cambridge MPhil with Police Scotland</span>
+<h3>Evaluating how well speech recognition preserves meaning</h3>
+<p>I evaluated four speech recognition systems on recordings of Scottish speech, including calls to Police Scotland’s 101 service. To judge whether a system was suitable for transcribing those calls, I wanted to know how faithfully it preserved each caller’s account. Word error rate, the standard measure of transcription accuracy, gives every missing word the same weight.</p><div class="demo" role="group" aria-label="Illustrative example of two transcription errors">
+<span class="meta">An illustrative example</span>
+<p class="line">“Well, I did not see him leave.”</p>
+<p class="line"><span class="reader">First transcript, omitting “Well”. </span><s aria-hidden="true">Well,</s> I did not see him leave.</p>
+<p class="line"><span class="reader">Second transcript, omitting “not”. </span>Well, I did <s aria-hidden="true">not</s> see him leave.</p>
+<p>Both transcripts lose one word out of seven. They get the same word error rate, but only the second reverses the speaker’s account.</p></div><p>I now see this as a question of <em>construct validity</em>. Word error rate measures how closely the words in a transcript match a reference. The problem arises when we use that score alone to conclude that a transcript preserves meaning.</p><p>For my dissertation, I developed a five-level scale to rate how much an error changed the speaker’s meaning. I then compared ratings from seven LLM judges with human ratings to see how reliably each model applied the scale.</p><details><summary>Combining transcripts and supporting human review</summary><p>On the police calls, combining transcripts from several systems preserved meaning more often than the best individual system did. Even so, most transcripts still contained errors that changed the meaning of what someone said.</p><p>I also tested whether sentence-level confidence scores could help reviewers identify errors that changed the speaker’s meaning.</p></details>
+</article>
+
+<article class="story">
+<span class="meta">2025 · Deep Learning Indaba, Kigali</span>
+<h3>Multilingual climate messaging dataset</h3>
+<p>I co-created a dataset of climate messages in English, Hausa, Yoruba and Igbo. The project was accepted for the African Datasets Showcase at Deep Learning Indaba 2025.</p>
+<a class="more" href="https://github.com/busola-sho/multilingual-climate-messaging-dataset">View the dataset on GitHub</a>
+
+</article>
+</div>
+</section>
+</main>
+<footer id="contact">
+  <div class="contact">
+    <h2>Get in touch</h2>
+    <div><p>If you’re working on AI evaluation, have a paper you think I’d enjoy, or just want to say hi, you can reach me on <a href="https://www.linkedin.com/in/olubusolami-sogunle/">LinkedIn</a>.</p>
+    <div class="social"><a href="https://github.com/busola-sho"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .9A11.3 11.3 0 0 0 8.4 23c.57.1.78-.25.78-.55v-2.1c-3.15.68-3.82-1.34-3.82-1.34-.52-1.32-1.26-1.67-1.26-1.67-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.02 1.73 2.66 1.23 3.31.94.1-.73.39-1.23.72-1.51-2.52-.29-5.16-1.26-5.16-5.6 0-1.23.44-2.25 1.16-3.04-.12-.29-.5-1.44.11-3 0 0 .95-.31 3.12 1.16a10.96 10.96 0 0 1 5.67 0c2.16-1.47 3.11-1.16 3.11-1.16.62 1.56.23 2.71.12 3 .72.79 1.16 1.81 1.16 3.04 0 4.35-2.65 5.3-5.18 5.58.41.36.77 1.04.77 2.11v3.11c0 .3.21.66.78.55A11.3 11.3 0 0 0 12 .9Z"/></svg><span>GitHub</span></a><a href="https://www.linkedin.com/in/olubusolami-sogunle/"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2ZM4.35 9.3v10.4h3.2V9.3ZM6 4.2a1.87 1.87 0 1 0 0 3.74A1.87 1.87 0 0 0 6 4.2Zm4 5.1v10.4h3.2v-5.2q0-2.65 2-2.65 1.78 0 1.78 2.65v5.2h3.2v-6.16q0-4.54-3.82-4.54-2.25 0-3.25 1.8V9.3Z"/></svg><span>LinkedIn</span></a><a href="https://substack.com/@busolasho"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M3 1h18v2.3H3zm0 4.6h18v2.3H3zm0 4.6h18V23l-9-5-9 5z"/></svg><span>Substack</span></a><a href="https://medium.com/@busolasogunle"><svg aria-hidden="true" viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="6.5" cy="12" rx="6.5" ry="6.7"/><ellipse cx="17" cy="12" rx="3.3" ry="6.4"/><ellipse cx="22.7" cy="12" rx="1.2" ry="5.9"/></g></svg><span>Medium</span></a></div></div>
+  </div>
+  <div class="end"><span>© 2026 Olubusolami Sogunle</span><a href="#top">Back to top</a></div>
+</footer>
+</div>
+<script>
+  // Directory URLs work on GitHub Pages. Open their index files when browsing offline.
+  if (location.protocol === "file:") {
+    for (const a of document.querySelectorAll('a[href]')) {
+      const href = a.getAttribute('href');
+      if (href.startsWith('.') && href.endsWith('/')) a.setAttribute('href',href+'index.html');
+    }
+  }
+</script>
+</body>
+</html>
