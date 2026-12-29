@@ -11,8 +11,8 @@
 :root{
   --paper:#fdfdf9;--ink:#18221f;--copy:#28332e;--quiet:#535e56;
   --sun:#ffcb30;--wash:#ffea98;--line:#dbe0d8;
-  --serif:"Ysabeau+Office",Arial,sans-serif;--display:Fraunces,Georgia,serif;
-  --sans:"Ysabeau+Office",Arial,sans-serif;--hand:Caveat,cursive;
+  --serif:"Ysabeau Office",Arial,sans-serif;--display:Fraunces,Georgia,serif;
+  --sans:"Ysabeau Office",Arial,sans-serif;--hand:Caveat,cursive;
 }
 *{box-sizing:border-box}
 html{scroll-padding-top:2rem}
