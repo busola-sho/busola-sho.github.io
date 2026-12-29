@@ -29,8 +29,8 @@
 <h1>Research</h1>
 <section>
 <h2>Current interests</h2>
-<p><em>LLM judges.</em> I’m interested in the mistakes language models consistently miss when evaluating other models, even when their ratings agree with human reviewers most of the time.</p>
-<p><em>Human–AI complementarity.</em> I’m exploring when people and AI systems catch different errors, particularly when reviewers have limited time.</p>
+<p><em>LLM judges.</em> A language model can agree with human reviewers most of the time and still miss the same kinds of mistake again and again. What are those blind spots, and how do we find them?</p>
+<p><em>Human–AI complementarity.</em> People and AI systems don’t always catch the same errors. When do their strengths differ, and how should that shape what a reviewer with limited time checks?</p>
 </section>
 
 <section id="projects">
@@ -38,11 +38,11 @@
 <article id="speech">
 <h3>Evaluating speech recognition with Police Scotland</h3>
 <p>For my MPhil in Machine Learning and Machine Intelligence at the University of Cambridge, I evaluated how well four speech recognition systems preserved meaning in Scottish speech, including calls to Police Scotland’s 101 service.</p>
-<p>Consider the sentence <q>Well, I did not see him leave.</q> Dropping <i>well</i> or <i>not</i> gives the same word error rate. Only one omission reverses the account. Using word error rate alone to judge meaning preservation raises a problem of <em>construct validity</em>.</p>
-<p>I developed a five-level scale for rating changes in meaning and compared seven LLM judges’ ratings with human judgements.</p>
+<p>Take the sentence <q>Well, I did not see him leave.</q> Dropping <i>well</i> or dropping <i>not</i> gives the same word error rate, but only one of them reverses the account. Word error rate counts wrong words, not changed meanings, so using it to judge whether meaning survived is a problem of <em>construct validity</em>.</p>
+<p>To measure meaning more directly, I developed a five-level scale for rating how much a transcript changes what was said, then tested how closely seven LLM judges’ ratings matched human ones.</p>
 <details>
 <summary>Results and human review</summary>
-<p>Combining transcripts preserved meaning more often than the best individual system did on the police calls. Most transcripts still contained errors that changed what a caller meant. I also tested whether sentence-level confidence scores could help reviewers find those errors.</p>
+<p>On the police calls, combining transcripts from several systems preserved meaning more often than the best single system, though most transcripts still contained errors that changed what a caller meant. Because those errors need a person to catch them, I also tested whether sentence-level confidence scores could point reviewers to them.</p>
 </details>
 </article>
 
