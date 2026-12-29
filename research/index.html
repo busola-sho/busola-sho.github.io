@@ -22,20 +22,20 @@
 <header class="intro"><h1>Research</h1><p>I’m interested in how AI evaluations inform decisions about where and when to use a system, and how much we can learn from evaluations carried out in a different setting.</p></header><section class="band">
 <h2>Current interests</h2>
 <div class="listing"><article class="story"><h3>How reliable are LLM judges?</h3>
-<p>When I used language models to assess transcripts for my dissertation, I had to decide how much to trust their ratings. I’m now interested in the errors a judge might consistently miss even when it agrees with human reviewers most of the time.</p></article>
-<article class="story"><h3>Where does human review help?</h3><p>If a reviewer can check only a few minutes of an hour-long recording, which parts should they listen to? I’m exploring how to tell when people and AI systems catch different errors, and whether working together helps them catch more of the ones that matter.</p></article></div>
+<p>Having used LLM judges in my previous research, I’m now keen on exploring how reliable these judges actually are and the implications of their reliability for governance, safet and high-stakes decision-making.</p></article>
+<article class="story"><h3>Human-review/Human-AI complementarity in evaluations</h3><p>I'm also interested in exploring the most efficient and reliable ways of ensuring human participation in evaluations especially for high-stakes/critical settings and increasingly advanced AI systems (scalable oversight)</p></article></div>
 </section><section class="band" id="projects">
 <h2>Selected work</h2>
 <div class="listing">
 <article class="story" id="speech">
-<span class="meta">2026 · Cambridge MPhil with Police Scotland</span>
-<h3>Evaluating how well speech recognition preserves meaning</h3>
-<p>I evaluated four speech recognition systems on recordings of Scottish speech, including calls to Police Scotland’s 101 service. To judge whether a system was suitable for transcribing those calls, I wanted to know how faithfully it preserved each caller’s account. Word error rate, the standard measure of transcription accuracy, gives every missing word the same weight.</p><div class="demo" role="group" aria-label="Illustrative example of two transcription errors">
+<span class="meta">2026 - MPhil Dissertation with Police Scotland</span>
+<h3>Evaluating how well AI transcripts preserves meaning</h3>
+<p>I evaluated four speech recognition systems on recordings of Scottish speech, including calls to Police Scotland’s 101 service. To judge whether a system was suitable for transcribing those calls, I wanted to know how faithfully it preserved each caller’s account. Word error rate (WER), the standard measure of transcription accuracy, gives every missing word the same weight.</p><div class="demo" role="group" aria-label="Illustrative example of two transcription errors">
 <span class="meta">An illustrative example</span>
 <p class="line">“Well, I did not see him leave.”</p>
 <p class="line"><span class="reader">First transcript, omitting “Well”. </span><s aria-hidden="true">Well,</s> I did not see him leave.</p>
 <p class="line"><span class="reader">Second transcript, omitting “not”. </span>Well, I did <s aria-hidden="true">not</s> see him leave.</p>
-<p>Both transcripts lose one word out of seven. They get the same word error rate, but only the second reverses the speaker’s account.</p></div><p>I now see this as a question of <em>construct validity</em>. Word error rate measures how closely the words in a transcript match a reference. The problem arises when we use that score alone to conclude that a transcript preserves meaning.</p><p>For my dissertation, I developed a five-level scale to rate how much an error changed the speaker’s meaning. I then compared ratings from seven LLM judges with human ratings to see how reliably each model applied the scale.</p><details><summary>Combining transcripts and supporting human review</summary><p>On the police calls, combining transcripts from several systems preserved meaning more often than the best individual system did. Even so, most transcripts still contained errors that changed the meaning of what someone said.</p><p>I also tested whether sentence-level confidence scores could help reviewers identify errors that changed the speaker’s meaning.</p></details>
+<p>Both transcripts lose one word out of seven. They get the same word error rate, but only the second reverses the speaker’s account.</p></div><p>I now see this as a question of <em>construct validity</em>. WER measures how closely the words in a transcript match a reference. The problem arises when we use that score alone to conclude that a transcript preserves meaning.</p><p>For my dissertation, I developed a five-level scale to rate how much an error changed the speaker’s meaning. I then compared ratings from seven LLM judges with human ratings to see how reliably each model applied the scale.</p><p>I also tested whether sentence-level confidence scores could help reviewers identify errors that changed the speaker’s meaning.</p>
 </article>
 
 <article class="story">
