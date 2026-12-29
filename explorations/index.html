@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explorations | Olubusolami Sogunle</title>
+<meta name="description" content="Experiments, code and notes by Olubusolami Sogunle.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="preload" href="../assets/fonts/eb-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/main.css">
+<style>
+  article h2 { font-size: 1.22rem; margin-bottom: .45rem }
+  article .resources { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; font-size: 1rem; margin-top: .55rem }
+  article ~ .empty { display: none }
+  main:has(article) .empty { display: none }
+</style>
+
+</head>
+<body id="top" class="explorations">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="mast">
+    <div class="name"><a href="../">Olubusolami Sogunle</a></div>
+    <div class="flower" aria-hidden="true">
+      <svg width="156" height="64" viewBox="0 0 156 64" fill="none">
+        <path d="M2 38 C34 39 69 30 69 15 C69 1 47 14 54 28 C61 43 104 56 134 56 C148 56 155 53 154 46" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+      </svg>
+      <img src="../assets/stem.svg" width="98" height="108" alt="">
+    </div>
+  </div>
+  <nav aria-label="Main"><a href="../">Home</a> <a href="../research/">Research</a> <a href="../explorations/" aria-current="page">Explorations</a> <a href="../writing/">Writing</a> <a href="../community/">Community</a></nav>
+</header>
+<main id="main">
+<h1>Explorations</h1>
+
+<!-- Add new explorations here, newest first. -->
+
+
+<!--
+  Copy the entire article block below and paste it above this comment.
+  Replace the title, description and URLs. Delete any link you don't need.
+
+<article>
+  <h2>Exploration title</h2>
+  <p>What I tried and what I found.</p>
+  <p class="resources">
+    <a href="https://github.com/busola-sho/REPOSITORY">Code on GitHub</a>
+    <a href="ARTICLE_URL">Article</a>
+  </p>
+</article>
+-->
+
+<p class="empty">I’ll share my experiments here, with code and notes on what I learn.</p>
+</main>
+<footer id="contact" aria-label="Contact and profiles">
+  <a href="https://github.com/busola-sho">GitHub</a> <a href="https://www.linkedin.com/in/olubusolami-sogunle/">LinkedIn</a> <a href="https://substack.com/@busolasho">Substack</a> <a href="https://medium.com/@busolasogunle">Medium</a>
+</footer>
+<script>
+  // Use explicit filenames for local previews and clean directory URLs online.
+  if (location.protocol === 'file:') {
+    for (const a of document.querySelectorAll('a[href]')) {
+      const url = a.getAttribute('href');
+      if (url.startsWith('.') && url.endsWith('/')) a.setAttribute('href',url + 'index.html');
+    }
+  }
+</script>
+</body>
+</html>
