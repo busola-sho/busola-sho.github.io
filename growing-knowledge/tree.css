@@ -1,0 +1,71 @@
+main h1 { margin-bottom: .65rem }
+.subtitle { font-style: italic }
+#tree { margin-top: 1.65rem; overflow-wrap: anywhere }
+#tree ul { list-style: none; padding-left: 1.55rem }
+#tree > details > ul { padding-left: .8rem }
+#tree li { position: relative; padding-left: 1.45rem }
+#tree li::before, #tree li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 1.5rem;
+  width: 1.05rem;
+  border-left: 1px solid #aaa;
+  pointer-events: none;
+}
+#tree li::before { border-bottom: 1px solid #aaa }
+#tree li:not(:last-child)::after { height: 100% }
+#tree details { margin: 0 }
+#tree summary {
+  display: flex;
+  align-items: baseline;
+  gap: .65rem;
+  list-style: none;
+  margin: 0;
+  padding: .75rem 0;
+  font-size: 1.15rem;
+  line-height: 1.5rem;
+  text-decoration: none;
+}
+#tree summary::-webkit-details-marker { display: none }
+#tree .branch { font-weight: 580; font-size: 1.28rem }
+#tree summary::before {
+  content: "";
+  flex: none;
+  width: .42rem;
+  height: .42rem;
+  border: solid currentColor;
+  border-width: 1px 1px 0 0;
+  transform: translateY(-.17rem) rotate(45deg);
+}
+#tree details[open] > summary:where(:not(.root))::before { transform: translateY(-.25rem) rotate(135deg) }
+#tree summary:hover span {
+  text-decoration: underline var(--sun) .13em;
+  text-underline-offset: .18em;
+}
+#tree summary:focus-visible { outline-offset: 0 }
+.note { padding: .3rem 0 1.5rem 1.1rem }
+.note p+p { margin-top: .5rem }
+@media (max-width: 35rem) {
+  #tree ul, .note { padding-left: .15rem }
+  #tree li { padding-left: 1rem }
+  #tree li::before { width: .65rem }
+}
+
+#tree .root { font-size: 1.45rem; font-weight: 620; align-items: center }
+#tree .root::before {
+  width: 1.65rem;
+  height: 1.65rem;
+  background: url("../assets/mark.svg") center / contain no-repeat;
+  border: 0;
+  transform: none;
+}
+#tree .root::after { content: "+"; font-weight: 400 }
+#tree details[open] > .root::after { content: "−" }
+#tree details[open] > summary:not(.branch, .root) span {
+  background: #fff3c6;
+  text-decoration: none;
+}
+.sources { color: #555; font-size: 1rem }
+.sources > * { display: block }

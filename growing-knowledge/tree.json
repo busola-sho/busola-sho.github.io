@@ -1,0 +1,256 @@
+{
+  "name": "AI evaluations",
+  "expanded": true,
+  "children": [
+    {
+      "name": "Measurement & validity",
+      "children": [
+        {
+          "name": "Validity",
+          "children": [
+            {
+              "name": "Content validity",
+              "description": "Does the evaluation adequately cover the intended capability?",
+              "example": "A coding benchmark that tests code generation but omits debugging.",
+              "sources": [
+                {
+                  "title": "AI Measurement Science (AIMS), Chapter 1",
+                  "url": "https://aimsbook.org/"
+                }
+              ]
+            },
+            {
+              "name": "Criterion validity",
+              "description": "Do evaluation scores agree with or predict an independent criterion?",
+              "example": "Comparing LLM judge assessments with expert assessments.",
+              "sources": [
+                {
+                  "title": "AI Measurement Science (AIMS), Chapter 1",
+                  "url": "https://aimsbook.org/"
+                }
+              ]
+            },
+            {
+              "name": "Construct validity",
+              "description": "Does variation in the intended construct drive variation in evaluation scores?",
+              "example": "A reasoning benchmark should measure reasoning ability rather than memorisation.",
+              "sources": [
+                {
+                  "title": "AI Measurement Science (AIMS), Chapter 1",
+                  "url": "https://aimsbook.org/"
+                }
+              ]
+            },
+            {
+              "name": "External validity",
+              "description": "Can evaluation findings generalise beyond the original evaluation setting?",
+              "example": "Whether ASR evaluation results generalise across accents and deployment contexts.",
+              "sources": [
+                {
+                  "title": "AI Measurement Science (AIMS), Chapter 1",
+                  "url": "https://aimsbook.org/"
+                }
+              ]
+            },
+            {
+              "name": "Consequential validity",
+              "description": "Considering the consequences of interpreting and using evaluation scores.",
+              "example": "Misleading evaluation scores creating unjustified confidence in a system's safety.",
+              "sources": [
+                {
+                  "title": "AI Measurement Science (AIMS), Chapter 1",
+                  "url": "https://aimsbook.org/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Threats to validity",
+          "children": [
+            {
+              "name": "Construct-irrelevant variance",
+              "description": "Evaluation scores vary because of factors unrelated to the intended construct.",
+              "example": "An LLM judge changes its assessment when only the formatting of a response changes.",
+              "sources": [
+                {
+                  "title": "AI Measurement Science (AIMS), Chapter 1",
+                  "url": "https://aimsbook.org/"
+                }
+              ]
+            },
+            {
+              "name": "Construct underrepresentation",
+              "description": "An evaluation fails to capture important aspects of the intended construct.",
+              "example": "Evaluating reasoning ability exclusively through arithmetic problems.",
+              "sources": [
+                {
+                  "title": "AI Measurement Science (AIMS), Chapter 1",
+                  "url": "https://aimsbook.org/"
+                }
+              ]
+            },
+            {
+              "name": "Benchmark contamination",
+              "description": "Prior exposure to evaluation material distorts measured performance.",
+              "example": "A model recalls benchmark answers rather than independently solving problems.",
+              "sources": [
+                {
+                  "title": "AI Measurement Science (AIMS), Chapter 1",
+                  "url": "https://aimsbook.org/"
+                }
+              ]
+            },
+            {
+              "name": "Differential item functioning",
+              "description": "An evaluation item behaves differently across groups with equivalent underlying ability.",
+              "sources": [
+                {
+                  "title": "AI Measurement Science (AIMS), Chapter 1",
+                  "url": "https://aimsbook.org/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Other foundational concepts",
+          "children": [
+            {
+              "name": "Latent constructs",
+              "description": "Underlying properties that cannot be directly observed but can be inferred through observable indicators.",
+              "sources": [
+                {
+                  "title": "AI Measurement Science (AIMS), Chapter 1",
+                  "url": "https://aimsbook.org/"
+                }
+              ]
+            },
+            {
+              "name": "Nomological networks",
+              "description": "The theoretical relationships between a construct, other constructs and observable indicators.",
+              "sources": [
+                {
+                  "title": "AI Measurement Science (AIMS), Chapter 1",
+                  "url": "https://aimsbook.org/"
+                }
+              ]
+            },
+            {
+              "name": "Causal standard of validity",
+              "description": "An evaluation is valid for a construct when that construct exists and variation in it causally produces variation in evaluation scores.",
+              "sources": [
+                {
+                  "title": "AI Measurement Science (AIMS), Chapter 1",
+                  "url": "https://aimsbook.org/"
+                }
+              ]
+            },
+            {
+              "name": "Unitary view of validity",
+              "description": "Validity concerns the extent to which evidence and theory support the intended interpretation of evaluation scores.",
+              "sources": [
+                {
+                  "title": "AI Measurement Science (AIMS), Chapter 1",
+                  "url": "https://aimsbook.org/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Reliability & uncertainty",
+      "children": [
+        {
+          "name": "Reliability",
+          "description": "Yet to explore formally."
+        },
+        {
+          "name": "Statistical uncertainty",
+          "description": "Applied during my MPhil dissertation, but seeking a deeper and more formal understanding.",
+          "sources": [
+            {
+              "title": "Cambridge MPhil dissertation, 2026."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LLMs as evaluators",
+      "description": "Previously worked with LLM judges during my MPhil dissertation. Currently exploring their reliability, limitations and techniques for improving their performance.",
+      "sources": [
+        {
+          "title": "Cambridge MPhil dissertation, 2026."
+        }
+      ],
+      "children": [
+        {
+          "name": "Judge validation",
+          "description": "Previously applied in my dissertation."
+        },
+        {
+          "name": "Judge sensitivity",
+          "description": "Previously explored; ongoing investigation."
+        },
+        {
+          "name": "Human–AI complementarity",
+          "description": "Ongoing research interest."
+        }
+      ]
+    },
+    {
+      "name": "Benchmarks",
+      "branch": true,
+      "description": "Yet to explore formally. Keen to understand how benchmarks are designed, validated and improved, and to conduct research in this area."
+    },
+    {
+      "name": "Generalisation & transferability",
+      "description": "A strong research interest that I have explored conceptually but am yet to investigate extensively.",
+      "children": [
+        {
+          "name": "In-distribution versus out-of-distribution generalisation",
+          "description": "Explored conceptually. Yet to investigate extensively."
+        },
+        {
+          "name": "Evaluation transferability",
+          "description": "Explored conceptually. Yet to investigate extensively."
+        }
+      ]
+    },
+    {
+      "name": "Applied evaluations",
+      "children": [
+        {
+          "name": "Speech recognition",
+          "description": "Meaning-aware evaluation of automatic speech recognition systems.",
+          "sources": [
+            {
+              "title": "Cambridge MPhil dissertation, 2026."
+            }
+          ]
+        },
+        {
+          "name": "AI impact evaluations",
+          "description": "Ongoing research on AI impact evaluation.",
+          "sources": [
+            {
+              "title": "Research fellowship at the Global Center on AI Governance."
+            }
+          ]
+        },
+        {
+          "name": "High-stakes AI",
+          "description": "Previously explored through speech recognition in policing. Interested in exploring further high-stakes applications.",
+          "sources": [
+            {
+              "title": "Cambridge MPhil dissertation in collaboration with Police Scotland, 2026."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
